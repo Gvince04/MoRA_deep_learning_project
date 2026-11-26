@@ -2,7 +2,7 @@ import numpy as np
 import lightgbm as lgb
 from sklearn.model_selection import train_test_split, KFold
 from sklearn.linear_model import LinearRegression, Ridge
-from sklearn.metrics import mean_squared_error, r2_score
+from sklearn.metrics import mean_squared_error, r2_score, root_mean_squared_error
 
 
     
@@ -37,12 +37,12 @@ def lgbm_train (df, label,lgbm_params, seed: int):
 
     y_train_pred = lgb_model.predict(X_train)
     lgb_train_r2 = r2_score(y_train, y_train_pred)
-    lgb_train_rmse = mean_squared_error(y_train, y_train_pred, squared=False)
+    lgb_train_rmse = root_mean_squared_error(y_train, y_train_pred)
 
    
     y_test_pred = lgb_model.predict(X_test)
     lgb_test_r2 = r2_score(y_test, y_test_pred)
-    lgb_test_rmse = mean_squared_error(y_test, y_test_pred, squared=False)
+    lgb_test_rmse = root_mean_squared_error(y_test, y_test_pred)
 
     
     results = {
@@ -102,7 +102,7 @@ def ridge_train ( df,label , seed: int, k: int = 5):
 
 
     final_r2 = r2_score(y_true_all, y_pred_all)
-    final_rmse = mean_squared_error(y_true_all, y_pred_all, squared=False)
+    final_rmse = root_mean_squared_error(y_true_all, y_pred_all)
 
 
     results = {
