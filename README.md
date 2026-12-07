@@ -1,64 +1,55 @@
-﻿# MoRA - Mobility as the Backbone for Geospatial Representation Learning at Scale
+# MoRA Reprodukció — Futtatási útmutató
 
-![MoRA](/figures/MoRA.png)
+Ez a kódtár a **MoRA: Mobility as the Backbone for Geospatial Representation Learning at Scale** (Wen et al., ICLR 2026, `arXiv:2506.01297`) cikk reprodukcióját és neurális hálós (`Linear` és `MLP` probe) kiterjesztését tartalmazza.
 
-*The methodological framework of MoRA.*
+* **GitHub repository:** `https://github.com/Gvince04/MoRA_deep_learning_project`
+* **Bemutatott verzió (commit hash):** `6f06326` *(frissítsd az aktuális `git rev-parse --short HEAD` értékkel, ha még módosítasz rajta)*
+* **Csapat (L laborcsoport):** Giricz Vince, Kormányos Antal, Szerencse Donát
 
-##
+---
 
-MoRA is a human-centric geospatial location encoder that integrates an unprecedented diversity of data modalities (i.e., human mobility as a graph, Points-of-Interest (POIs) as textual data, satellite imagery as visual input, and demographic distributions represented as tabular categorical histograms) through a scalable multimodal fusion framework. It leverages mobility data as the backbone, fusing information from other modalities into it using a CLIP-based approach.
+## 1. Mappastruktúra
 
-## Environment Settings
-Install required packages
+* `pretrained_distilled_model/` — A szerzők által kiadott `distilled_MoRA.pth` súlyok és a gömbi harmonikus (`SphericalHarmonics`) koordináta-kódoló.
+* `embeddings/` — A kiadott befagyasztott reprezentációk (`distilled_MoRA` 128d, `SatCLIP` 256d, `GeoCLIP` 512d).
+* `evaluation/` — A szerzők eredeti `utils.py` segédfüggvényei és a 7 publikus downstream feladat adatai (`POP`, `CRI`, `NTL`, `EDU`, `ELD`, `HOU`, `HSR`).
+* `my_testing/` — Saját reprodukciós és kiterjesztő notebookok:
+  * `01_distilled_MoRA_testing.ipynb` — A `distilled_MoRA.pth` checkpoint és az inferencia-lánc ellenőrzése.
+  * `02_reproduction_multiseed_lgbm.ipynb` — 10 seedes LightGBM kiértékelés (`210` futás) a szerzők hiperparamétereivel.
+  * `03_reproduction_lightning.ipynb` — PyTorch Lightning `Linear` és `MLP` probe kiértékelés (`5` seed, `210` futás) és az ábrák generálása.
+* `my_testing/results/` — A teljes mérési nyersanyagok (`lgbm_multiseed_raw.csv`, `lightning_multiseed_raw.csv`) és a generált ábrák.
 
-```python
-pip install -r requirements.txt
-```
+---
 
-## Training
+## 2. Környezet telepítése
 
-To train MoRA, prepare the required dataset, configure the paths appropriately, adjust the training parameters in `MoRA/configs/default_ChinaFullSet.yaml`, and start training by executing:
+Ajánlott Python 3.10+ környezet (`uv`, `venv` vagy `conda`) használata.
 
 ```bash
-cd MoRA
-python main.py
+git clone https://github.com/Gvince04/MoRA_deep_learning_project.git
+cd MoRA_deep_learning_project
+
+# Virtuális környezet létrehozása és aktiválása
+python -m venv .venv
+source .venv/bin/activate  # Windows WSL2 / Linux esetén
+
+# Szükséges csomagok telepítése
+pip install torch pytorch-lightning lightgbm scikit-learn pandas numpy matplotlib seaborn jupyterlab
 ```
 
-## Inference
+*(Megjegyzés: a PyTorch Lightning futtatásához CUDA-képes GPU ajánlott, de CPU-n is lefut.)*
 
-We distill the MoRA embeddings for privacy concerns. The distilled model consists of two components, i.e., a position encoder that maps countinuous geographic coordinates into 1024-d embeddings and an MLP trained to fit the pretrained region embeddings from MoRA. The model is trained under the supervision of MoRA's grid-level embeddings, allowing users to retrieve embeddings for any arbitrary coordinate.
+---
 
-Usage of pretrained surrogate model is simple.
+## 3. A fő eredmények reprodukálása
 
-```python
-import sys
-import torch
+1. Indítsd el a JupyterLabot a projekt gyökérkönyvtárából:
+   ```bash
+   jupyter lab
+   ```
+2. Nyisd meg és futtasd végig sorrendben a `my_testing/` mappában található három notebookot (`Run -> Run All Cells`):
+   * **`01_distilled_MoRA_testing.ipynb`** — Ellenőrzi, hogy a publikus `.pth` fájl a 8000. epochból származik, és teszteli a koordináta-alapú előrejelzést.
+   * **`02_reproduction_multiseed_lgbm.ipynb`** — Lefuttatja a 10 seedes (`[42, 7, 123, 256, 512, 777, 1024, 2025, 4096, 9999]`) LightGBM benchmarkot mind a 3 modellen és mind a 7 feladaton, majd elmenti az eredményeket a `my_testing/results/lgbm_multiseed_raw.csv` fájlba.
+   * **`03_reproduction_lightning.ipynb`** — Lefuttatja az 5 seedes (`[42, 7, 123, 256, 512]`) PyTorch Lightning `Linear` és `MLP` probe kiértékelést (kizárólag a tanítóhalmazon illesztett `StandardScaler`-rel), elmenti a `my_testing/results/lightning_multiseed_raw.csv` fájlt, és kirajzolja az összehasonlító ábrákat.
 
-# Run this example from the repository root.
-sys.path.append("pretrained_distilled_model")
-
-from distilled_model import load
-
-path = "pretrained_distilled_model/distilled_MoRA.pth"
-device = "cuda" if torch.cuda.is_available() else "cpu"
-
-c = torch.randn(32, 2)  # Represents a batch of 32 locations (lon/lat).
-
-model = load(path, device=device)  # Load the distilled model as a surrogate for MoRA.
-
-model.eval()
-with torch.no_grad():
-    emb = model(c.double().to(device)).detach().cpu()
-```
-
-For detailed usage demonstration, please find the tutorial notebook: [MoRA usage tutorial](tutorial.ipynb)
-
-## Downstream evaluation
-
-We construct a benchmark dataset of 9 downstream prediction tasks spanning social and economic domains at various spatial scales to evaluate the performance of the embeddings. MoRA achieves significantly superior performance, improving by 12.9% on average, across all tasks. See [Downstream tasks evaluation](evaluation/downstream_evaluation.ipynb) for a detailed demonstration of downstream usage and evaluation.
-
-![tasks](/figures/tasks.png)
-
-## Accreditation
-
-Ya Wen and Jixuan Cai and Qiyao Ma and Linyan Li and Xinhua Chen and Chris Webster and Yulun Zhou* (2025). MoRA: Mobility as the Backbone for Geospatial Representation Learning at Scale. ICLR 2026. https://arxiv.org/abs/2506.01297.
+*(Minden notebook hibatűrő CSV-naplózással készült: ha a futás megszakad, újraindításkor automatikusan a már kész soroktól folytatja a mérést.)*
