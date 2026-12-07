@@ -1,0 +1,9 @@
+{
+  "os": "Linux 6.18.58.1-microsoft-standard-WSL2",
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "vram_gb": 4.0,
+  "cuda_version": "13.2",
+  "pytorch": "2.15.0+cu132",
+  "lightning": "2.6.6",
+  "accelerator": "gpu"
+}
