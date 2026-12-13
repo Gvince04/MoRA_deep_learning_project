@@ -46,6 +46,7 @@ for logger_name in [
     "lightning.pytorch.utilities.rank_zero",
     "lightning.pytorch.accelerators.cuda",
     "lightning.fabric",
+    "lightning.fabric.plugins.environments.slurm",
     "pytorch_lightning",
 ]:
     logging.getLogger(logger_name).setLevel(logging.ERROR)
@@ -293,7 +294,7 @@ def run_single_probe(
         enable_checkpointing=False,
         enable_progress_bar=False,
         enable_model_summary=False,
-        deterministic=False,
+        deterministic=False
     )
 
     t0 = time.perf_counter()
