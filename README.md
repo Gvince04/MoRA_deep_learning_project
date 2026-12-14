@@ -3,7 +3,7 @@
 Ez a repository az eredeti MoRA projekt ([README_original.md](README_original.md)) klónja, kibővítve a saját kiértékelési és optimalizálási kísérleteinkkel a `my_testing/` mappában.
 
 - **GitHub repository:** `https://github.com/Gvince04/MoRA_deep_learning_project`
-- **Bemutatott verzió (commit hash):** 64d1c25
+- **Bemutatott verzió (commit hash):** bdfffc9
 - **Csapat (L laborcsoport):** Giricz Vince, Kormányos Antal, Szerencse Donát
 
 ---
