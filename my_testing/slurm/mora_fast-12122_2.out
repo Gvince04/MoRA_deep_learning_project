@@ -1,0 +1,186 @@
+  os              : Linux 7.0.0-31-generic
+  gpu             : NVIDIA RTX A2000 12GB
+  vram_gb         : 11.62
+  cuda_version    : 12.6
+  pytorch         : 2.14.1+cu126
+  accelerator     : gpu
+Kész futások: 0 / 140
+
+======================================================================
+Modell betöltése: geoclip (geoclip.pkl)
+  [geoclip        | linear | POP | seed=  42] R2=0.1024 | RMSE=641.8005 | ep= 20 | 1.17s
+  [geoclip        | linear | POP | seed=   7] R2=0.1112 | RMSE=681.8758 | ep= 45 | 1.39s
+  [geoclip        | linear | POP | seed= 123] R2=0.1017 | RMSE=690.6625 | ep= 41 | 1.30s
+  [geoclip        | linear | POP | seed= 256] R2=0.1060 | RMSE=724.2246 | ep= 19 | 0.81s
+  [geoclip        | linear | POP | seed= 512] R2=0.1064 | RMSE=636.0100 | ep= 52 | 1.56s
+  [geoclip        | linear | POP | seed=1024] R2=0.1072 | RMSE=668.2386 | ep= 36 | 1.19s
+  [geoclip        | linear | POP | seed=2024] R2=0.1007 | RMSE=664.1791 | ep= 28 | 1.01s
+  [geoclip        | linear | POP | seed=2025] R2=0.0958 | RMSE=715.7280 | ep= 15 | 0.71s
+  [geoclip        | linear | POP | seed=2026] R2=0.0974 | RMSE=717.8398 | ep= 53 | 1.58s
+  [geoclip        | linear | POP | seed=9999] R2=0.1041 | RMSE=710.2791 | ep= 49 | 1.49s
+  --> geoclip | linear | POP: R2=0.1033±0.0046, össz. idő=12.2s
+  [geoclip        | mlp    | POP | seed=  42] R2=0.6030 | RMSE=426.8380 | ep= 37 | 2.51s
+  [geoclip        | mlp    | POP | seed=   7] R2=0.5873 | RMSE=464.6377 | ep= 36 | 2.43s
+  [geoclip        | mlp    | POP | seed= 123] R2=0.5862 | RMSE=468.7927 | ep= 29 | 2.11s
+  [geoclip        | mlp    | POP | seed= 256] R2=0.6873 | RMSE=428.3367 | ep= 55 | 3.34s
+  [geoclip        | mlp    | POP | seed= 512] R2=0.6192 | RMSE=415.1875 | ep= 54 | 3.28s
+  [geoclip        | mlp    | POP | seed=1024] R2=0.6727 | RMSE=404.5760 | ep= 68 | 3.95s
+  [geoclip        | mlp    | POP | seed=2024] R2=0.6594 | RMSE=408.7291 | ep= 88 | 4.87s
+  [geoclip        | mlp    | POP | seed=2025] R2=0.6012 | RMSE=475.3599 | ep= 26 | 1.97s
+  [geoclip        | mlp    | POP | seed=2026] R2=0.6249 | RMSE=462.7844 | ep= 55 | 3.33s
+  [geoclip        | mlp    | POP | seed=9999] R2=0.6563 | RMSE=439.9555 | ep= 56 | 3.37s
+  --> geoclip | mlp | POP: R2=0.6297±0.0367, össz. idő=31.2s
+  [geoclip        | linear | CRI | seed=  42] R2=0.1805 | RMSE=0.6527 | ep= 80 | 2.20s
+  [geoclip        | linear | CRI | seed=   7] R2=0.1818 | RMSE=0.6659 | ep= 42 | 1.33s
+  [geoclip        | linear | CRI | seed= 123] R2=0.1727 | RMSE=0.6679 | ep= 52 | 1.56s
+  [geoclip        | linear | CRI | seed= 256] R2=0.1836 | RMSE=0.6604 | ep= 51 | 1.53s
+  [geoclip        | linear | CRI | seed= 512] R2=0.1766 | RMSE=0.6509 | ep= 48 | 1.47s
+  [geoclip        | linear | CRI | seed=1024] R2=0.1747 | RMSE=0.6654 | ep= 44 | 1.37s
+  [geoclip        | linear | CRI | seed=2024] R2=0.1780 | RMSE=0.6622 | ep= 53 | 1.57s
+  [geoclip        | linear | CRI | seed=2025] R2=0.1718 | RMSE=0.6669 | ep= 59 | 1.71s
+  [geoclip        | linear | CRI | seed=2026] R2=0.1768 | RMSE=0.6627 | ep= 34 | 1.14s
+  [geoclip        | linear | CRI | seed=9999] R2=0.1745 | RMSE=0.6607 | ep= 58 | 1.70s
+  --> geoclip | linear | CRI: R2=0.1771±0.0039, össz. idő=15.6s
+  [geoclip        | mlp    | CRI | seed=  42] R2=0.3605 | RMSE=0.5765 | ep= 30 | 2.14s
+  [geoclip        | mlp    | CRI | seed=   7] R2=0.3720 | RMSE=0.5834 | ep= 44 | 2.79s
+  [geoclip        | mlp    | CRI | seed= 123] R2=0.3478 | RMSE=0.5930 | ep= 29 | 2.11s
+  [geoclip        | mlp    | CRI | seed= 256] R2=0.3752 | RMSE=0.5777 | ep= 50 | 3.10s
+  [geoclip        | mlp    | CRI | seed= 512] R2=0.3544 | RMSE=0.5763 | ep= 32 | 2.25s
+  [geoclip        | mlp    | CRI | seed=1024] R2=0.3570 | RMSE=0.5873 | ep= 39 | 2.58s
+  [geoclip        | mlp    | CRI | seed=2024] R2=0.3722 | RMSE=0.5787 | ep= 33 | 2.30s
+  [geoclip        | mlp    | CRI | seed=2025] R2=0.3464 | RMSE=0.5924 | ep= 44 | 2.82s
+  [geoclip        | mlp    | CRI | seed=2026] R2=0.3509 | RMSE=0.5884 | ep= 42 | 2.74s
+  [geoclip        | mlp    | CRI | seed=9999] R2=0.3521 | RMSE=0.5853 | ep= 30 | 2.16s
+  --> geoclip | mlp | CRI: R2=0.3589±0.0107, össz. idő=25.0s
+  [geoclip        | linear | NTL | seed=  42] R2=0.1678 | RMSE=0.3952 | ep= 18 | 0.10s
+  [geoclip        | linear | NTL | seed=   7] R2=0.1491 | RMSE=0.4022 | ep= 20 | 0.11s
+  [geoclip        | linear | NTL | seed= 123] R2=0.1273 | RMSE=0.3872 | ep= 36 | 0.16s
+  [geoclip        | linear | NTL | seed= 256] R2=0.1162 | RMSE=0.4150 | ep= 19 | 0.11s
+  [geoclip        | linear | NTL | seed= 512] R2=0.1677 | RMSE=0.4353 | ep= 25 | 0.13s
+  [geoclip        | linear | NTL | seed=1024] R2=0.1481 | RMSE=0.3854 | ep= 17 | 0.10s
+  [geoclip        | linear | NTL | seed=2024] R2=0.1296 | RMSE=0.3961 | ep= 55 | 0.22s
+  [geoclip        | linear | NTL | seed=2025] R2=0.1443 | RMSE=0.4011 | ep= 15 | 0.10s
+  [geoclip        | linear | NTL | seed=2026] R2=0.1436 | RMSE=0.3998 | ep= 15 | 0.10s
+  [geoclip        | linear | NTL | seed=9999] R2=0.1327 | RMSE=0.3996 | ep= 21 | 0.11s
+  --> geoclip | linear | NTL: R2=0.1426±0.0168, össz. idő=1.2s
+  [geoclip        | mlp    | NTL | seed=  42] R2=0.2614 | RMSE=0.3723 | ep= 29 | 0.27s
+  [geoclip        | mlp    | NTL | seed=   7] R2=0.2275 | RMSE=0.3832 | ep= 23 | 0.24s
+  [geoclip        | mlp    | NTL | seed= 123] R2=0.2031 | RMSE=0.3701 | ep= 27 | 0.26s
+  [geoclip        | mlp    | NTL | seed= 256] R2=0.2107 | RMSE=0.3921 | ep= 17 | 0.20s
+  [geoclip        | mlp    | NTL | seed= 512] R2=0.2746 | RMSE=0.4064 | ep= 15 | 0.19s
+  [geoclip        | mlp    | NTL | seed=1024] R2=0.2089 | RMSE=0.3714 | ep= 28 | 0.27s
+  [geoclip        | mlp    | NTL | seed=2024] R2=0.2088 | RMSE=0.3777 | ep= 20 | 0.22s
+  [geoclip        | mlp    | NTL | seed=2025] R2=0.2612 | RMSE=0.3727 | ep= 15 | 0.19s
+  [geoclip        | mlp    | NTL | seed=2026] R2=0.2312 | RMSE=0.3789 | ep= 50 | 0.40s
+  [geoclip        | mlp    | NTL | seed=9999] R2=0.2227 | RMSE=0.3783 | ep= 17 | 0.20s
+  --> geoclip | mlp | NTL: R2=0.2310±0.0258, össz. idő=2.4s
+  [geoclip        | linear | EDU | seed=  42] R2=0.4823 | RMSE=0.9757 | ep=  1 | 0.35s
+  [geoclip        | linear | EDU | seed=   7] R2=0.4408 | RMSE=0.9791 | ep=  3 | 0.41s
+  [geoclip        | linear | EDU | seed= 123] R2=0.5105 | RMSE=0.9329 | ep=  5 | 0.45s
+  [geoclip        | linear | EDU | seed= 256] R2=0.4741 | RMSE=0.9345 | ep= 21 | 0.78s
+  [geoclip        | linear | EDU | seed= 512] R2=0.4472 | RMSE=0.9079 | ep= 24 | 0.84s
+  [geoclip        | linear | EDU | seed=1024] R2=0.3872 | RMSE=0.9687 | ep=  8 | 0.50s
+  [geoclip        | linear | EDU | seed=2024] R2=0.5333 | RMSE=0.8804 | ep= 12 | 0.59s
+  [geoclip        | linear | EDU | seed=2025] R2=0.5130 | RMSE=0.8823 | ep=  9 | 0.52s
+  [geoclip        | linear | EDU | seed=2026] R2=0.4922 | RMSE=0.9554 | ep=  4 | 0.44s
+  [geoclip        | linear | EDU | seed=9999] R2=0.4324 | RMSE=1.0052 | ep=  1 | 0.35s
+  --> geoclip | linear | EDU: R2=0.4713±0.0445, össz. idő=5.3s
+  [geoclip        | mlp    | EDU | seed=  42] R2=0.6063 | RMSE=0.8510 | ep= 15 | 1.41s
+  [geoclip        | mlp    | EDU | seed=   7] R2=0.5866 | RMSE=0.8418 | ep=  6 | 0.94s
+  [geoclip        | mlp    | EDU | seed= 123] R2=0.6536 | RMSE=0.7847 | ep= 53 | 2.85s
+  [geoclip        | mlp    | EDU | seed= 256] R2=0.6286 | RMSE=0.7853 | ep= 20 | 1.46s
+  [geoclip        | mlp    | EDU | seed= 512] R2=0.5749 | RMSE=0.7961 | ep= 24 | 1.85s
+  [geoclip        | mlp    | EDU | seed=1024] R2=0.5458 | RMSE=0.8340 | ep= 19 | 1.67s
+  [geoclip        | mlp    | EDU | seed=2024] R2=0.6626 | RMSE=0.7486 | ep= 13 | 1.31s
+  [geoclip        | mlp    | EDU | seed=2025] R2=0.6288 | RMSE=0.7703 | ep= 28 | 1.85s
+  [geoclip        | mlp    | EDU | seed=2026] R2=0.6303 | RMSE=0.8152 | ep= 15 | 1.36s
+  [geoclip        | mlp    | EDU | seed=9999] R2=0.6503 | RMSE=0.7890 | ep= 11 | 1.23s
+  --> geoclip | mlp | EDU: R2=0.6168±0.0378, össz. idő=15.9s
+  [geoclip        | linear | ELD | seed=  42] R2=0.5812 | RMSE=2.8285 | ep= 15 | 0.65s
+  [geoclip        | linear | ELD | seed=   7] R2=0.5433 | RMSE=2.8421 | ep= 16 | 0.68s
+  [geoclip        | linear | ELD | seed= 123] R2=0.5336 | RMSE=2.8614 | ep=  9 | 0.52s
+  [geoclip        | linear | ELD | seed= 256] R2=0.4894 | RMSE=2.9434 | ep=  5 | 0.44s
+  [geoclip        | linear | ELD | seed= 512] R2=0.5457 | RMSE=2.7272 | ep=  4 | 0.43s
+  [geoclip        | linear | ELD | seed=1024] R2=0.4294 | RMSE=2.8358 | ep= 14 | 0.63s
+  [geoclip        | linear | ELD | seed=2024] R2=0.5661 | RMSE=2.6564 | ep= 13 | 0.61s
+  [geoclip        | linear | ELD | seed=2025] R2=0.5533 | RMSE=2.8146 | ep= 14 | 0.64s
+  [geoclip        | linear | ELD | seed=2026] R2=0.5414 | RMSE=2.9157 | ep=  3 | 0.41s
+  [geoclip        | linear | ELD | seed=9999] R2=0.5315 | RMSE=2.7783 | ep= 15 | 0.66s
+  --> geoclip | linear | ELD: R2=0.5315±0.0432, össz. idő=5.7s
+  [geoclip        | mlp    | ELD | seed=  42] R2=0.6927 | RMSE=2.4229 | ep= 15 | 1.41s
+  [geoclip        | mlp    | ELD | seed=   7] R2=0.6612 | RMSE=2.4477 | ep= 20 | 1.77s
+  [geoclip        | mlp    | ELD | seed= 123] R2=0.6594 | RMSE=2.4452 | ep=  4 | 1.14s
+  [geoclip        | mlp    | ELD | seed= 256] R2=0.6365 | RMSE=2.4837 | ep= 16 | 1.51s
+  [geoclip        | mlp    | ELD | seed= 512] R2=0.6525 | RMSE=2.3853 | ep= 15 | 1.28s
+  [geoclip        | mlp    | ELD | seed=1024] R2=0.6025 | RMSE=2.3669 | ep= 16 | 1.38s
+  [geoclip        | mlp    | ELD | seed=2024] R2=0.6609 | RMSE=2.3485 | ep=  8 | 1.24s
+  [geoclip        | mlp    | ELD | seed=2025] R2=0.6851 | RMSE=2.3631 | ep= 15 | 1.64s
+  [geoclip        | mlp    | ELD | seed=2026] R2=0.6405 | RMSE=2.5815 | ep= 40 | 2.42s
+  [geoclip        | mlp    | ELD | seed=9999] R2=0.6424 | RMSE=2.4272 | ep= 11 | 1.52s
+  --> geoclip | mlp | ELD: R2=0.6534±0.0256, össz. idő=15.3s
+  [geoclip        | linear | HOU | seed=  42] R2=0.3912 | RMSE=7.6138 | ep= 11 | 0.56s
+  [geoclip        | linear | HOU | seed=   7] R2=0.5190 | RMSE=7.0060 | ep=  6 | 0.47s
+  [geoclip        | linear | HOU | seed= 123] R2=0.4972 | RMSE=7.0081 | ep= 13 | 0.60s
+  [geoclip        | linear | HOU | seed= 256] R2=0.4419 | RMSE=6.9357 | ep=  8 | 0.51s
+  [geoclip        | linear | HOU | seed= 512] R2=0.4888 | RMSE=6.8118 | ep=  4 | 0.43s
+  [geoclip        | linear | HOU | seed=1024] R2=0.4667 | RMSE=7.0277 | ep=  6 | 0.46s
+  [geoclip        | linear | HOU | seed=2024] R2=0.4675 | RMSE=6.7644 | ep=  4 | 0.42s
+  [geoclip        | linear | HOU | seed=2025] R2=0.4635 | RMSE=7.1500 | ep=  5 | 0.45s
+  [geoclip        | linear | HOU | seed=2026] R2=0.4644 | RMSE=7.2866 | ep= 31 | 0.99s
+  [geoclip        | linear | HOU | seed=9999] R2=0.5001 | RMSE=6.5897 | ep= 10 | 0.56s
+  --> geoclip | linear | HOU: R2=0.4700±0.0357, össz. idő=5.4s
+  [geoclip        | mlp    | HOU | seed=  42] R2=0.5603 | RMSE=6.4708 | ep= 32 | 1.99s
+  [geoclip        | mlp    | HOU | seed=   7] R2=0.6211 | RMSE=6.2186 | ep= 31 | 1.91s
+  [geoclip        | mlp    | HOU | seed= 123] R2=0.5899 | RMSE=6.3288 | ep=  4 | 0.95s
+  [geoclip        | mlp    | HOU | seed= 256] R2=0.5322 | RMSE=6.3502 | ep=  5 | 0.95s
+  [geoclip        | mlp    | HOU | seed= 512] R2=0.6422 | RMSE=5.6988 | ep= 19 | 1.44s
+  [geoclip        | mlp    | HOU | seed=1024] R2=0.6117 | RMSE=5.9968 | ep= 10 | 1.25s
+  [geoclip        | mlp    | HOU | seed=2024] R2=0.6285 | RMSE=5.6498 | ep= 28 | 1.88s
+  [geoclip        | mlp    | HOU | seed=2025] R2=0.5994 | RMSE=6.1783 | ep=  4 | 0.97s
+  [geoclip        | mlp    | HOU | seed=2026] R2=0.5793 | RMSE=6.4578 | ep= 11 | 1.25s
+  [geoclip        | mlp    | HOU | seed=9999] R2=0.6516 | RMSE=5.5010 | ep= 20 | 1.67s
+  --> geoclip | mlp | HOU: R2=0.6016±0.0373, össz. idő=14.3s
+  [geoclip        | linear | HSR | seed=  42] R2=0.5176 | RMSE=5.1115 | ep= 15 | 0.65s
+  [geoclip        | linear | HSR | seed=   7] R2=0.5702 | RMSE=6.0760 | ep= 11 | 0.58s
+  [geoclip        | linear | HSR | seed= 123] R2=0.5017 | RMSE=5.6498 | ep= 10 | 0.56s
+  [geoclip        | linear | HSR | seed= 256] R2=0.5212 | RMSE=5.1331 | ep= 15 | 0.66s
+  [geoclip        | linear | HSR | seed= 512] R2=0.5127 | RMSE=5.4193 | ep= 24 | 0.85s
+  [geoclip        | linear | HSR | seed=1024] R2=0.6015 | RMSE=5.0193 | ep= 15 | 0.66s
+  [geoclip        | linear | HSR | seed=2024] R2=0.5101 | RMSE=5.5031 | ep= 22 | 0.80s
+  [geoclip        | linear | HSR | seed=2025] R2=0.5801 | RMSE=5.0755 | ep=  2 | 0.38s
+  [geoclip        | linear | HSR | seed=2026] R2=0.5564 | RMSE=5.5556 | ep= 23 | 0.81s
+  [geoclip        | linear | HSR | seed=9999] R2=0.6041 | RMSE=5.5736 | ep=  2 | 0.38s
+  --> geoclip | linear | HSR: R2=0.5476±0.0396, össz. idő=6.3s
+  [geoclip        | mlp    | HSR | seed=  42] R2=0.7282 | RMSE=3.8369 | ep= 19 | 1.61s
+  [geoclip        | mlp    | HSR | seed=   7] R2=0.7353 | RMSE=4.7681 | ep= 10 | 1.11s
+  [geoclip        | mlp    | HSR | seed= 123] R2=0.6898 | RMSE=4.4577 | ep= 38 | 2.19s
+  [geoclip        | mlp    | HSR | seed= 256] R2=0.6549 | RMSE=4.3582 | ep= 31 | 2.10s
+  [geoclip        | mlp    | HSR | seed= 512] R2=0.6574 | RMSE=4.5437 | ep=  8 | 1.04s
+  [geoclip        | mlp    | HSR | seed=1024] R2=0.7780 | RMSE=3.7463 | ep= 18 | 1.43s
+  [geoclip        | mlp    | HSR | seed=2024] R2=0.7435 | RMSE=3.9824 | ep= 37 | 2.19s
+  [geoclip        | mlp    | HSR | seed=2025] R2=0.7253 | RMSE=4.1058 | ep= 17 | 1.56s
+  [geoclip        | mlp    | HSR | seed=2026] R2=0.7494 | RMSE=4.1760 | ep= 34 | 2.39s
+  [geoclip        | mlp    | HSR | seed=9999] R2=0.7342 | RMSE=4.5671 | ep= 10 | 1.20s
+  --> geoclip | mlp | HSR: R2=0.7196±0.0400, össz. idő=16.8s
+
+=== Test R_squared — LINEAR Probe (mean ± std) ===
+model          geoclip
+task                  
+POP    0.1033 ± 0.0046
+CRI    0.1771 ± 0.0039
+NTL    0.1426 ± 0.0168
+EDU    0.4713 ± 0.0445
+ELD    0.5315 ± 0.0432
+HOU    0.4700 ± 0.0357
+HSR    0.5476 ± 0.0396
+
+=== Test R_squared — MLP Probe (mean ± std) ===
+model          geoclip
+task                  
+POP    0.6297 ± 0.0367
+CRI    0.3589 ± 0.0107
+NTL    0.2310 ± 0.0258
+EDU    0.6168 ± 0.0378
+ELD    0.6534 ± 0.0256
+HOU    0.6016 ± 0.0373
+HSR    0.7196 ± 0.0400

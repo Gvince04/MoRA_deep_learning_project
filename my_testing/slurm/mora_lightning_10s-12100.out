@@ -1,0 +1,25 @@
+=== Experimental Setup — PyTorch Lightning ===
+  os              : Linux 7.0.0-31-generic
+  gpu             : NVIDIA RTX A2000 12GB
+  vram_gb         : 11.62
+  cuda_version    : 12.6
+  pytorch         : 2.14.1+cu126
+  lightning       : 2.6.6
+  accelerator     : gpu
+Kész futások: 0 / 420
+
+======================================================================
+Modell betöltése: distilled_MoRA (distilled_MoRA.pkl)
+Traceback (most recent call last):
+  File "/shared/fzgctc/projects/mora/my_testing/scripts/03_reproduction_lightning.py", line 522, in <module>
+    main()
+  File "/shared/fzgctc/projects/mora/my_testing/scripts/03_reproduction_lightning.py", line 353, in main
+    emb_df = pd.read_pickle(emb_path)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/shared/anaconda/fzgctc/.conda/envs/dl/lib/python3.12/site-packages/pandas/io/pickle.py", line 235, in read_pickle
+    with get_handle(
+         ^^^^^^^^^^^
+  File "/shared/anaconda/fzgctc/.conda/envs/dl/lib/python3.12/site-packages/pandas/io/common.py", line 954, in get_handle
+    handle = open(handle, ioargs.mode)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/shared/fzgctc/projects/mora/embeddings/distilled_MoRA.pkl'

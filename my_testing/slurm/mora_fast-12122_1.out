@@ -1,0 +1,186 @@
+  os              : Linux 7.0.0-31-generic
+  gpu             : NVIDIA RTX A2000 12GB
+  vram_gb         : 11.62
+  cuda_version    : 12.6
+  pytorch         : 2.14.1+cu126
+  accelerator     : gpu
+Kész futások: 0 / 140
+
+======================================================================
+Modell betöltése: satclip (satclip.pkl)
+  [satclip        | linear | POP | seed=  42] R2=0.0931 | RMSE=645.1198 | ep= 66 | 2.21s
+  [satclip        | linear | POP | seed=   7] R2=0.0968 | RMSE=687.3571 | ep= 87 | 2.40s
+  [satclip        | linear | POP | seed= 123] R2=0.0821 | RMSE=698.1831 | ep=115 | 2.99s
+  [satclip        | linear | POP | seed= 256] R2=0.0814 | RMSE=734.1030 | ep= 57 | 1.71s
+  [satclip        | linear | POP | seed= 512] R2=0.0888 | RMSE=642.2411 | ep= 64 | 1.86s
+  [satclip        | linear | POP | seed=1024] R2=0.0830 | RMSE=677.2371 | ep= 96 | 2.57s
+  [satclip        | linear | POP | seed=2024] R2=0.0857 | RMSE=669.6880 | ep= 68 | 1.93s
+  [satclip        | linear | POP | seed=2025] R2=0.0754 | RMSE=723.7883 | ep= 76 | 2.11s
+  [satclip        | linear | POP | seed=2026] R2=0.0779 | RMSE=725.5797 | ep= 92 | 2.51s
+  [satclip        | linear | POP | seed=9999] R2=0.0847 | RMSE=717.9319 | ep=138 | 3.49s
+  --> satclip | linear | POP: R2=0.0849±0.0066, össz. idő=23.8s
+  [satclip        | mlp    | POP | seed=  42] R2=0.2750 | RMSE=576.8019 | ep= 78 | 4.41s
+  [satclip        | mlp    | POP | seed=   7] R2=0.3391 | RMSE=587.9765 | ep=149 | 6.95s
+  [satclip        | mlp    | POP | seed= 123] R2=0.3173 | RMSE=602.0984 | ep= 81 | 4.46s
+  [satclip        | mlp    | POP | seed= 256] R2=0.3287 | RMSE=627.5454 | ep= 98 | 5.22s
+  [satclip        | mlp    | POP | seed= 512] R2=0.3436 | RMSE=545.0977 | ep=127 | 6.64s
+  [satclip        | mlp    | POP | seed=1024] R2=0.4049 | RMSE=545.5593 | ep=148 | 6.89s
+  [satclip        | mlp    | POP | seed=2024] R2=0.3383 | RMSE=569.6904 | ep=146 | 6.93s
+  [satclip        | mlp    | POP | seed=2025] R2=0.3090 | RMSE=625.7195 | ep= 95 | 5.14s
+  [satclip        | mlp    | POP | seed=2026] R2=0.3382 | RMSE=614.6658 | ep=148 | 7.05s
+  [satclip        | mlp    | POP | seed=9999] R2=0.4126 | RMSE=575.1259 | ep=127 | 6.56s
+  --> satclip | mlp | POP: R2=0.3407±0.0413, össz. idő=60.2s
+  [satclip        | linear | CRI | seed=  42] R2=0.1754 | RMSE=0.6547 | ep= 80 | 2.22s
+  [satclip        | linear | CRI | seed=   7] R2=0.1797 | RMSE=0.6668 | ep= 92 | 2.52s
+  [satclip        | linear | CRI | seed= 123] R2=0.1713 | RMSE=0.6684 | ep= 95 | 2.59s
+  [satclip        | linear | CRI | seed= 256] R2=0.1802 | RMSE=0.6618 | ep= 90 | 2.46s
+  [satclip        | linear | CRI | seed= 512] R2=0.1750 | RMSE=0.6515 | ep= 98 | 2.63s
+  [satclip        | linear | CRI | seed=1024] R2=0.1708 | RMSE=0.6670 | ep= 97 | 2.63s
+  [satclip        | linear | CRI | seed=2024] R2=0.1736 | RMSE=0.6639 | ep= 83 | 2.31s
+  [satclip        | linear | CRI | seed=2025] R2=0.1683 | RMSE=0.6683 | ep=111 | 2.95s
+  [satclip        | linear | CRI | seed=2026] R2=0.1753 | RMSE=0.6633 | ep=122 | 3.22s
+  [satclip        | linear | CRI | seed=9999] R2=0.1727 | RMSE=0.6614 | ep=137 | 3.51s
+  --> satclip | linear | CRI: R2=0.1742±0.0038, össz. idő=27.0s
+  [satclip        | mlp    | CRI | seed=  42] R2=0.2986 | RMSE=0.6038 | ep=148 | 7.00s
+  [satclip        | mlp    | CRI | seed=   7] R2=0.3035 | RMSE=0.6144 | ep=147 | 6.99s
+  [satclip        | mlp    | CRI | seed= 123] R2=0.2960 | RMSE=0.6161 | ep=147 | 6.99s
+  [satclip        | mlp    | CRI | seed= 256] R2=0.3086 | RMSE=0.6077 | ep=136 | 6.99s
+  [satclip        | mlp    | CRI | seed= 512] R2=0.3044 | RMSE=0.5983 | ep=144 | 6.98s
+  [satclip        | mlp    | CRI | seed=1024] R2=0.2950 | RMSE=0.6150 | ep=131 | 6.82s
+  [satclip        | mlp    | CRI | seed=2024] R2=0.3077 | RMSE=0.6076 | ep=144 | 6.91s
+  [satclip        | mlp    | CRI | seed=2025] R2=0.2801 | RMSE=0.6218 | ep=143 | 6.94s
+  [satclip        | mlp    | CRI | seed=2026] R2=0.2834 | RMSE=0.6182 | ep=145 | 6.93s
+  [satclip        | mlp    | CRI | seed=9999] R2=0.3025 | RMSE=0.6073 | ep=149 | 6.91s
+  --> satclip | mlp | CRI: R2=0.2980±0.0097, össz. idő=69.5s
+  [satclip        | linear | NTL | seed=  42] R2=0.1686 | RMSE=0.3950 | ep= 82 | 0.29s
+  [satclip        | linear | NTL | seed=   7] R2=0.1342 | RMSE=0.4057 | ep= 87 | 0.31s
+  [satclip        | linear | NTL | seed= 123] R2=0.1377 | RMSE=0.3849 | ep= 79 | 0.29s
+  [satclip        | linear | NTL | seed= 256] R2=0.1078 | RMSE=0.4169 | ep= 65 | 0.24s
+  [satclip        | linear | NTL | seed= 512] R2=0.1661 | RMSE=0.4357 | ep=105 | 0.36s
+  [satclip        | linear | NTL | seed=1024] R2=0.1583 | RMSE=0.3831 | ep= 75 | 0.27s
+  [satclip        | linear | NTL | seed=2024] R2=0.1259 | RMSE=0.3970 | ep= 78 | 0.28s
+  [satclip        | linear | NTL | seed=2025] R2=0.1393 | RMSE=0.4023 | ep= 75 | 0.27s
+  [satclip        | linear | NTL | seed=2026] R2=0.1334 | RMSE=0.4022 | ep=149 | 0.45s
+  [satclip        | linear | NTL | seed=9999] R2=0.1423 | RMSE=0.3974 | ep= 75 | 0.27s
+  --> satclip | linear | NTL: R2=0.1414±0.0187, össz. idő=3.1s
+  [satclip        | mlp    | NTL | seed=  42] R2=0.2533 | RMSE=0.3743 | ep= 75 | 0.54s
+  [satclip        | mlp    | NTL | seed=   7] R2=0.2397 | RMSE=0.3802 | ep= 72 | 0.52s
+  [satclip        | mlp    | NTL | seed= 123] R2=0.2485 | RMSE=0.3593 | ep=102 | 0.70s
+  [satclip        | mlp    | NTL | seed= 256] R2=0.2139 | RMSE=0.3913 | ep=123 | 0.82s
+  [satclip        | mlp    | NTL | seed= 512] R2=0.2706 | RMSE=0.4075 | ep= 29 | 0.27s
+  [satclip        | mlp    | NTL | seed=1024] R2=0.2548 | RMSE=0.3604 | ep= 77 | 0.55s
+  [satclip        | mlp    | NTL | seed=2024] R2=0.2300 | RMSE=0.3726 | ep= 42 | 0.34s
+  [satclip        | mlp    | NTL | seed=2025] R2=0.2693 | RMSE=0.3707 | ep= 69 | 0.50s
+  [satclip        | mlp    | NTL | seed=2026] R2=0.2477 | RMSE=0.3747 | ep=128 | 0.85s
+  [satclip        | mlp    | NTL | seed=9999] R2=0.2305 | RMSE=0.3764 | ep= 40 | 0.33s
+  --> satclip | mlp | NTL: R2=0.2458±0.0178, össz. idő=5.4s
+  [satclip        | linear | EDU | seed=  42] R2=0.4411 | RMSE=1.0139 | ep= 60 | 1.56s
+  [satclip        | linear | EDU | seed=   7] R2=0.3520 | RMSE=1.0539 | ep= 26 | 0.89s
+  [satclip        | linear | EDU | seed= 123] R2=0.4333 | RMSE=1.0038 | ep= 44 | 1.26s
+  [satclip        | linear | EDU | seed= 256] R2=0.4064 | RMSE=0.9927 | ep= 43 | 1.22s
+  [satclip        | linear | EDU | seed= 512] R2=0.3530 | RMSE=0.9822 | ep= 13 | 0.62s
+  [satclip        | linear | EDU | seed=1024] R2=0.3352 | RMSE=1.0090 | ep= 23 | 0.82s
+  [satclip        | linear | EDU | seed=2024] R2=0.4377 | RMSE=0.9664 | ep= 25 | 0.86s
+  [satclip        | linear | EDU | seed=2025] R2=0.3994 | RMSE=0.9799 | ep= 63 | 1.67s
+  [satclip        | linear | EDU | seed=2026] R2=0.4170 | RMSE=1.0237 | ep= 81 | 2.07s
+  [satclip        | linear | EDU | seed=9999] R2=0.4275 | RMSE=1.0095 | ep= 29 | 0.97s
+  --> satclip | linear | EDU: R2=0.4003±0.0395, össz. idő=11.9s
+  [satclip        | mlp    | EDU | seed=  42] R2=0.5112 | RMSE=0.9481 | ep= 89 | 4.30s
+  [satclip        | mlp    | EDU | seed=   7] R2=0.5283 | RMSE=0.8992 | ep= 95 | 4.49s
+  [satclip        | mlp    | EDU | seed= 123] R2=0.5735 | RMSE=0.8708 | ep=137 | 6.26s
+  [satclip        | mlp    | EDU | seed= 256] R2=0.5033 | RMSE=0.9082 | ep=105 | 4.94s
+  [satclip        | mlp    | EDU | seed= 512] R2=0.5137 | RMSE=0.8515 | ep=119 | 5.70s
+  [satclip        | mlp    | EDU | seed=1024] R2=0.4372 | RMSE=0.9283 | ep= 27 | 1.73s
+  [satclip        | mlp    | EDU | seed=2024] R2=0.5953 | RMSE=0.8199 | ep= 97 | 4.79s
+  [satclip        | mlp    | EDU | seed=2025] R2=0.5455 | RMSE=0.8524 | ep= 69 | 3.65s
+  [satclip        | mlp    | EDU | seed=2026] R2=0.5533 | RMSE=0.8961 | ep= 91 | 4.42s
+  [satclip        | mlp    | EDU | seed=9999] R2=0.5359 | RMSE=0.9089 | ep= 32 | 1.98s
+  --> satclip | mlp | EDU: R2=0.5297±0.0434, össz. idő=42.2s
+  [satclip        | linear | ELD | seed=  42] R2=0.6425 | RMSE=2.6133 | ep= 36 | 1.09s
+  [satclip        | linear | ELD | seed=   7] R2=0.5422 | RMSE=2.8453 | ep= 23 | 0.84s
+  [satclip        | linear | ELD | seed= 123] R2=0.5872 | RMSE=2.6920 | ep= 56 | 1.52s
+  [satclip        | linear | ELD | seed= 256] R2=0.5265 | RMSE=2.8344 | ep= 36 | 1.11s
+  [satclip        | linear | ELD | seed= 512] R2=0.5180 | RMSE=2.8092 | ep= 29 | 0.96s
+  [satclip        | linear | ELD | seed=1024] R2=0.5249 | RMSE=2.5876 | ep= 47 | 1.34s
+  [satclip        | linear | ELD | seed=2024] R2=0.5891 | RMSE=2.5853 | ep= 92 | 2.24s
+  [satclip        | linear | ELD | seed=2025] R2=0.5978 | RMSE=2.6709 | ep= 60 | 1.60s
+  [satclip        | linear | ELD | seed=2026] R2=0.5432 | RMSE=2.9098 | ep= 26 | 0.89s
+  [satclip        | linear | ELD | seed=9999] R2=0.5673 | RMSE=2.6700 | ep= 36 | 1.09s
+  --> satclip | linear | ELD: R2=0.5639±0.0401, össz. idő=12.7s
+  [satclip        | mlp    | ELD | seed=  42] R2=0.7115 | RMSE=2.3476 | ep= 34 | 2.16s
+  [satclip        | mlp    | ELD | seed=   7] R2=0.6122 | RMSE=2.6189 | ep= 22 | 1.93s
+  [satclip        | mlp    | ELD | seed= 123] R2=0.6670 | RMSE=2.4177 | ep= 41 | 2.51s
+  [satclip        | mlp    | ELD | seed= 256] R2=0.6078 | RMSE=2.5797 | ep= 31 | 1.99s
+  [satclip        | mlp    | ELD | seed= 512] R2=0.6399 | RMSE=2.4282 | ep= 27 | 1.79s
+  [satclip        | mlp    | ELD | seed=1024] R2=0.6077 | RMSE=2.3514 | ep= 63 | 3.42s
+  [satclip        | mlp    | ELD | seed=2024] R2=0.6317 | RMSE=2.4476 | ep= 26 | 1.78s
+  [satclip        | mlp    | ELD | seed=2025] R2=0.6730 | RMSE=2.4082 | ep=101 | 5.23s
+  [satclip        | mlp    | ELD | seed=2026] R2=0.6383 | RMSE=2.5893 | ep= 56 | 3.01s
+  [satclip        | mlp    | ELD | seed=9999] R2=0.6406 | RMSE=2.4332 | ep= 17 | 1.38s
+  --> satclip | mlp | ELD: R2=0.6430±0.0330, össz. idő=25.2s
+  [satclip        | linear | HOU | seed=  42] R2=0.4058 | RMSE=7.5220 | ep= 83 | 2.08s
+  [satclip        | linear | HOU | seed=   7] R2=0.4873 | RMSE=7.2335 | ep= 59 | 1.60s
+  [satclip        | linear | HOU | seed= 123] R2=0.4195 | RMSE=7.5299 | ep= 80 | 2.00s
+  [satclip        | linear | HOU | seed= 256] R2=0.4746 | RMSE=6.7297 | ep= 46 | 1.27s
+  [satclip        | linear | HOU | seed= 512] R2=0.4767 | RMSE=6.8920 | ep= 52 | 1.44s
+  [satclip        | linear | HOU | seed=1024] R2=0.4604 | RMSE=7.0692 | ep= 44 | 1.25s
+  [satclip        | linear | HOU | seed=2024] R2=0.4786 | RMSE=6.6938 | ep= 58 | 1.56s
+  [satclip        | linear | HOU | seed=2025] R2=0.4506 | RMSE=7.2353 | ep= 57 | 1.53s
+  [satclip        | linear | HOU | seed=2026] R2=0.4268 | RMSE=7.5377 | ep= 46 | 1.33s
+  [satclip        | linear | HOU | seed=9999] R2=0.4964 | RMSE=6.6138 | ep= 59 | 1.59s
+  --> satclip | linear | HOU: R2=0.4577±0.0309, össz. idő=15.6s
+  [satclip        | mlp    | HOU | seed=  42] R2=0.4916 | RMSE=6.9579 | ep= 39 | 2.22s
+  [satclip        | mlp    | HOU | seed=   7] R2=0.5569 | RMSE=6.7242 | ep= 51 | 2.76s
+  [satclip        | mlp    | HOU | seed= 123] R2=0.5436 | RMSE=6.6767 | ep=101 | 4.76s
+  [satclip        | mlp    | HOU | seed= 256] R2=0.5402 | RMSE=6.2956 | ep= 23 | 2.02s
+  [satclip        | mlp    | HOU | seed= 512] R2=0.5870 | RMSE=6.1228 | ep= 75 | 3.62s
+  [satclip        | mlp    | HOU | seed=1024] R2=0.5399 | RMSE=6.5279 | ep= 10 | 1.26s
+  [satclip        | mlp    | HOU | seed=2024] R2=0.5817 | RMSE=5.9950 | ep= 34 | 2.12s
+  [satclip        | mlp    | HOU | seed=2025] R2=0.5846 | RMSE=6.2909 | ep= 73 | 4.11s
+  [satclip        | mlp    | HOU | seed=2026] R2=0.4929 | RMSE=7.0904 | ep= 16 | 1.55s
+  [satclip        | mlp    | HOU | seed=9999] R2=0.5770 | RMSE=6.0614 | ep= 39 | 2.37s
+  --> satclip | mlp | HOU: R2=0.5495±0.0354, össz. idő=26.8s
+  [satclip        | linear | HSR | seed=  42] R2=0.4780 | RMSE=5.3173 | ep= 36 | 1.09s
+  [satclip        | linear | HSR | seed=   7] R2=0.5126 | RMSE=6.4707 | ep= 35 | 1.07s
+  [satclip        | linear | HSR | seed= 123] R2=0.5498 | RMSE=5.3699 | ep= 41 | 1.18s
+  [satclip        | linear | HSR | seed= 256] R2=0.5394 | RMSE=5.0346 | ep= 45 | 1.28s
+  [satclip        | linear | HSR | seed= 512] R2=0.4252 | RMSE=5.8860 | ep= 42 | 1.22s
+  [satclip        | linear | HSR | seed=1024] R2=0.5663 | RMSE=5.2369 | ep= 35 | 1.07s
+  [satclip        | linear | HSR | seed=2024] R2=0.5380 | RMSE=5.3441 | ep= 69 | 1.76s
+  [satclip        | linear | HSR | seed=2025] R2=0.5440 | RMSE=5.2894 | ep= 86 | 2.12s
+  [satclip        | linear | HSR | seed=2026] R2=0.5737 | RMSE=5.4466 | ep= 66 | 1.70s
+  [satclip        | linear | HSR | seed=9999] R2=0.5480 | RMSE=5.9554 | ep= 32 | 1.00s
+  --> satclip | linear | HSR: R2=0.5275±0.0450, össz. idő=13.5s
+  [satclip        | mlp    | HSR | seed=  42] R2=0.6715 | RMSE=4.2178 | ep= 35 | 2.92s
+  [satclip        | mlp    | HSR | seed=   7] R2=0.7007 | RMSE=5.0706 | ep= 30 | 2.26s
+  [satclip        | mlp    | HSR | seed= 123] R2=0.6781 | RMSE=4.5405 | ep= 37 | 3.06s
+  [satclip        | mlp    | HSR | seed= 256] R2=0.6102 | RMSE=4.6318 | ep= 39 | 2.46s
+  [satclip        | mlp    | HSR | seed= 512] R2=0.6118 | RMSE=4.8371 | ep= 47 | 2.99s
+  [satclip        | mlp    | HSR | seed=1024] R2=0.7229 | RMSE=4.1860 | ep= 20 | 1.45s
+  [satclip        | mlp    | HSR | seed=2024] R2=0.6923 | RMSE=4.3618 | ep= 20 | 2.02s
+  [satclip        | mlp    | HSR | seed=2025] R2=0.7070 | RMSE=4.2401 | ep= 49 | 3.00s
+  [satclip        | mlp    | HSR | seed=2026] R2=0.6887 | RMSE=4.6539 | ep= 25 | 1.72s
+  [satclip        | mlp    | HSR | seed=9999] R2=0.7269 | RMSE=4.6294 | ep= 21 | 1.55s
+  --> satclip | mlp | HSR: R2=0.6810±0.0408, össz. idő=23.4s
+
+=== Test R_squared — LINEAR Probe (mean ± std) ===
+model          satclip
+task                  
+POP    0.0849 ± 0.0066
+CRI    0.1742 ± 0.0038
+NTL    0.1414 ± 0.0187
+EDU    0.4003 ± 0.0395
+ELD    0.5639 ± 0.0401
+HOU    0.4577 ± 0.0309
+HSR    0.5275 ± 0.0450
+
+=== Test R_squared — MLP Probe (mean ± std) ===
+model          satclip
+task                  
+POP    0.3407 ± 0.0413
+CRI    0.2980 ± 0.0097
+NTL    0.2458 ± 0.0178
+EDU    0.5297 ± 0.0434
+ELD    0.6430 ± 0.0330
+HOU    0.5495 ± 0.0354
+HSR    0.6810 ± 0.0408

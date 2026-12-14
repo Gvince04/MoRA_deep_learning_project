@@ -1,0 +1,186 @@
+  os              : Linux 7.0.0-31-generic
+  gpu             : NVIDIA RTX A2000 12GB
+  vram_gb         : 11.62
+  cuda_version    : 12.6
+  pytorch         : 2.14.1+cu126
+  accelerator     : gpu
+Kész futások: 0 / 140
+
+======================================================================
+Modell betöltése: distilled_MoRA (distilled_MoRA.pkl)
+  [distilled_MoRA | linear | POP | seed=  42] R2=0.6655 | RMSE=391.7657 | ep=  9 | 1.32s
+  [distilled_MoRA | linear | POP | seed=   7] R2=0.6815 | RMSE=408.1760 | ep= 32 | 1.10s
+  [distilled_MoRA | linear | POP | seed= 123] R2=0.6815 | RMSE=411.2813 | ep= 43 | 1.37s
+  [distilled_MoRA | linear | POP | seed= 256] R2=0.6747 | RMSE=436.8842 | ep= 46 | 1.44s
+  [distilled_MoRA | linear | POP | seed= 512] R2=0.6796 | RMSE=380.8001 | ep= 56 | 1.63s
+  [distilled_MoRA | linear | POP | seed=1024] R2=0.6455 | RMSE=421.0698 | ep= 49 | 1.51s
+  [distilled_MoRA | linear | POP | seed=2024] R2=0.6860 | RMSE=392.4430 | ep= 33 | 1.14s
+  [distilled_MoRA | linear | POP | seed=2025] R2=0.6766 | RMSE=428.0551 | ep=101 | 2.71s
+  [distilled_MoRA | linear | POP | seed=2026] R2=0.6698 | RMSE=434.2036 | ep= 32 | 1.11s
+  [distilled_MoRA | linear | POP | seed=9999] R2=0.6694 | RMSE=431.4636 | ep= 44 | 1.39s
+  --> distilled_MoRA | linear | POP: R2=0.6730±0.0116, össz. idő=14.7s
+  [distilled_MoRA | mlp    | POP | seed=  42] R2=0.7377 | RMSE=346.9701 | ep= 27 | 2.05s
+  [distilled_MoRA | mlp    | POP | seed=   7] R2=0.7614 | RMSE=353.2821 | ep= 58 | 3.46s
+  [distilled_MoRA | mlp    | POP | seed= 123] R2=0.7652 | RMSE=353.1085 | ep= 31 | 2.17s
+  [distilled_MoRA | mlp    | POP | seed= 256] R2=0.7786 | RMSE=360.4003 | ep= 51 | 3.14s
+  [distilled_MoRA | mlp    | POP | seed= 512] R2=0.7712 | RMSE=321.8128 | ep= 51 | 3.13s
+  [distilled_MoRA | mlp    | POP | seed=1024] R2=0.7527 | RMSE=351.7093 | ep=129 | 6.66s
+  [distilled_MoRA | mlp    | POP | seed=2024] R2=0.7854 | RMSE=324.4325 | ep= 81 | 4.53s
+  [distilled_MoRA | mlp    | POP | seed=2025] R2=0.7357 | RMSE=387.0034 | ep= 31 | 2.20s
+  [distilled_MoRA | mlp    | POP | seed=2026] R2=0.8185 | RMSE=321.9383 | ep= 94 | 5.08s
+  [distilled_MoRA | mlp    | POP | seed=9999] R2=0.7872 | RMSE=346.1344 | ep= 55 | 3.33s
+  --> distilled_MoRA | mlp | POP: R2=0.7694±0.0249, össz. idő=35.7s
+  [distilled_MoRA | linear | CRI | seed=  42] R2=0.6864 | RMSE=0.4037 | ep= 22 | 0.87s
+  [distilled_MoRA | linear | CRI | seed=   7] R2=0.6941 | RMSE=0.4072 | ep= 59 | 1.71s
+  [distilled_MoRA | linear | CRI | seed= 123] R2=0.6964 | RMSE=0.4046 | ep= 73 | 2.03s
+  [distilled_MoRA | linear | CRI | seed= 256] R2=0.7003 | RMSE=0.4001 | ep= 48 | 1.46s
+  [distilled_MoRA | linear | CRI | seed= 512] R2=0.6881 | RMSE=0.4006 | ep= 50 | 1.50s
+  [distilled_MoRA | linear | CRI | seed=1024] R2=0.6914 | RMSE=0.4069 | ep= 71 | 2.01s
+  [distilled_MoRA | linear | CRI | seed=2024] R2=0.6905 | RMSE=0.4063 | ep= 44 | 1.37s
+  [distilled_MoRA | linear | CRI | seed=2025] R2=0.6890 | RMSE=0.4087 | ep= 53 | 1.57s
+  [distilled_MoRA | linear | CRI | seed=2026] R2=0.6949 | RMSE=0.4034 | ep= 12 | 0.64s
+  [distilled_MoRA | linear | CRI | seed=9999] R2=0.6955 | RMSE=0.4013 | ep= 64 | 1.82s
+  --> distilled_MoRA | linear | CRI: R2=0.6927±0.0043, össz. idő=15.0s
+  [distilled_MoRA | mlp    | CRI | seed=  42] R2=0.7091 | RMSE=0.3889 | ep= 90 | 4.92s
+  [distilled_MoRA | mlp    | CRI | seed=   7] R2=0.7158 | RMSE=0.3925 | ep= 73 | 4.12s
+  [distilled_MoRA | mlp    | CRI | seed= 123] R2=0.7183 | RMSE=0.3897 | ep= 73 | 4.15s
+  [distilled_MoRA | mlp    | CRI | seed= 256] R2=0.7211 | RMSE=0.3860 | ep= 80 | 4.48s
+  [distilled_MoRA | mlp    | CRI | seed= 512] R2=0.7057 | RMSE=0.3891 | ep= 85 | 4.66s
+  [distilled_MoRA | mlp    | CRI | seed=1024] R2=0.7137 | RMSE=0.3919 | ep= 60 | 3.57s
+  [distilled_MoRA | mlp    | CRI | seed=2024] R2=0.7152 | RMSE=0.3897 | ep= 57 | 3.36s
+  [distilled_MoRA | mlp    | CRI | seed=2025] R2=0.7115 | RMSE=0.3937 | ep= 53 | 3.17s
+  [distilled_MoRA | mlp    | CRI | seed=2026] R2=0.7152 | RMSE=0.3898 | ep= 35 | 2.38s
+  [distilled_MoRA | mlp    | CRI | seed=9999] R2=0.7139 | RMSE=0.3890 | ep= 67 | 3.84s
+  --> distilled_MoRA | mlp | CRI: R2=0.7140±0.0044, össz. idő=38.7s
+  [distilled_MoRA | linear | NTL | seed=  42] R2=0.5972 | RMSE=0.2750 | ep= 26 | 0.15s
+  [distilled_MoRA | linear | NTL | seed=   7] R2=0.5831 | RMSE=0.2815 | ep= 36 | 0.16s
+  [distilled_MoRA | linear | NTL | seed= 123] R2=0.6150 | RMSE=0.2572 | ep= 39 | 0.17s
+  [distilled_MoRA | linear | NTL | seed= 256] R2=0.6387 | RMSE=0.2653 | ep= 48 | 0.19s
+  [distilled_MoRA | linear | NTL | seed= 512] R2=0.6284 | RMSE=0.2909 | ep= 73 | 0.27s
+  [distilled_MoRA | linear | NTL | seed=1024] R2=0.5646 | RMSE=0.2755 | ep= 70 | 0.26s
+  [distilled_MoRA | linear | NTL | seed=2024] R2=0.6255 | RMSE=0.2598 | ep= 75 | 0.28s
+  [distilled_MoRA | linear | NTL | seed=2025] R2=0.6228 | RMSE=0.2663 | ep= 69 | 0.26s
+  [distilled_MoRA | linear | NTL | seed=2026] R2=0.6023 | RMSE=0.2725 | ep= 50 | 0.20s
+  [distilled_MoRA | linear | NTL | seed=9999] R2=0.6075 | RMSE=0.2688 | ep= 38 | 0.16s
+  --> distilled_MoRA | linear | NTL: R2=0.6085±0.0226, össz. idő=2.1s
+  [distilled_MoRA | mlp    | NTL | seed=  42] R2=0.6422 | RMSE=0.2591 | ep= 58 | 0.45s
+  [distilled_MoRA | mlp    | NTL | seed=   7] R2=0.5757 | RMSE=0.2840 | ep= 42 | 0.35s
+  [distilled_MoRA | mlp    | NTL | seed= 123] R2=0.5902 | RMSE=0.2654 | ep= 35 | 0.31s
+  [distilled_MoRA | mlp    | NTL | seed= 256] R2=0.6030 | RMSE=0.2781 | ep= 30 | 0.28s
+  [distilled_MoRA | mlp    | NTL | seed= 512] R2=0.6448 | RMSE=0.2844 | ep= 50 | 0.40s
+  [distilled_MoRA | mlp    | NTL | seed=1024] R2=0.5789 | RMSE=0.2709 | ep= 48 | 0.39s
+  [distilled_MoRA | mlp    | NTL | seed=2024] R2=0.6185 | RMSE=0.2623 | ep= 56 | 0.43s
+  [distilled_MoRA | mlp    | NTL | seed=2025] R2=0.5978 | RMSE=0.2750 | ep= 39 | 0.33s
+  [distilled_MoRA | mlp    | NTL | seed=2026] R2=0.6254 | RMSE=0.2644 | ep= 99 | 0.69s
+  [distilled_MoRA | mlp    | NTL | seed=9999] R2=0.6098 | RMSE=0.2680 | ep= 54 | 0.42s
+  --> distilled_MoRA | mlp | NTL: R2=0.6086±0.0242, össz. idő=4.0s
+  [distilled_MoRA | linear | EDU | seed=  42] R2=0.6860 | RMSE=0.7599 | ep= 65 | 1.65s
+  [distilled_MoRA | linear | EDU | seed=   7] R2=0.6495 | RMSE=0.7751 | ep= 44 | 1.26s
+  [distilled_MoRA | linear | EDU | seed= 123] R2=0.5901 | RMSE=0.8537 | ep= 32 | 1.02s
+  [distilled_MoRA | linear | EDU | seed= 256] R2=0.7121 | RMSE=0.6914 | ep= 43 | 1.26s
+  [distilled_MoRA | linear | EDU | seed= 512] R2=0.6098 | RMSE=0.7627 | ep= 44 | 1.25s
+  [distilled_MoRA | linear | EDU | seed=1024] R2=0.7070 | RMSE=0.6698 | ep= 29 | 0.96s
+  [distilled_MoRA | linear | EDU | seed=2024] R2=0.6776 | RMSE=0.7318 | ep= 39 | 1.17s
+  [distilled_MoRA | linear | EDU | seed=2025] R2=0.6938 | RMSE=0.6997 | ep= 63 | 1.65s
+  [distilled_MoRA | linear | EDU | seed=2026] R2=0.6869 | RMSE=0.7502 | ep= 28 | 0.91s
+  [distilled_MoRA | linear | EDU | seed=9999] R2=0.7196 | RMSE=0.7065 | ep= 14 | 0.64s
+  --> distilled_MoRA | linear | EDU: R2=0.6732±0.0436, össz. idő=11.8s
+  [distilled_MoRA | mlp    | EDU | seed=  42] R2=0.8762 | RMSE=0.4771 | ep= 75 | 3.85s
+  [distilled_MoRA | mlp    | EDU | seed=   7] R2=0.8596 | RMSE=0.4906 | ep= 65 | 3.62s
+  [distilled_MoRA | mlp    | EDU | seed= 123] R2=0.8690 | RMSE=0.4825 | ep= 49 | 3.58s
+  [distilled_MoRA | mlp    | EDU | seed= 256] R2=0.8697 | RMSE=0.4652 | ep= 34 | 3.04s
+  [distilled_MoRA | mlp    | EDU | seed= 512] R2=0.8517 | RMSE=0.4702 | ep= 50 | 3.10s
+  [distilled_MoRA | mlp    | EDU | seed=1024] R2=0.8592 | RMSE=0.4643 | ep= 83 | 4.18s
+  [distilled_MoRA | mlp    | EDU | seed=2024] R2=0.8586 | RMSE=0.4846 | ep= 38 | 3.46s
+  [distilled_MoRA | mlp    | EDU | seed=2025] R2=0.8627 | RMSE=0.4685 | ep= 42 | 2.45s
+  [distilled_MoRA | mlp    | EDU | seed=2026] R2=0.8711 | RMSE=0.4813 | ep= 36 | 2.19s
+  [distilled_MoRA | mlp    | EDU | seed=9999] R2=0.8812 | RMSE=0.4598 | ep= 29 | 1.84s
+  --> distilled_MoRA | mlp | EDU: R2=0.8659±0.0091, össz. idő=31.3s
+  [distilled_MoRA | linear | ELD | seed=  42] R2=0.6580 | RMSE=2.5560 | ep= 27 | 0.90s
+  [distilled_MoRA | linear | ELD | seed=   7] R2=0.6019 | RMSE=2.6533 | ep= 43 | 1.25s
+  [distilled_MoRA | linear | ELD | seed= 123] R2=0.5500 | RMSE=2.8106 | ep= 23 | 0.83s
+  [distilled_MoRA | linear | ELD | seed= 256] R2=0.5791 | RMSE=2.6726 | ep= 44 | 1.25s
+  [distilled_MoRA | linear | ELD | seed= 512] R2=0.5782 | RMSE=2.6280 | ep= 47 | 1.32s
+  [distilled_MoRA | linear | ELD | seed=1024] R2=0.5224 | RMSE=2.5944 | ep= 54 | 1.46s
+  [distilled_MoRA | linear | ELD | seed=2024] R2=0.6184 | RMSE=2.4915 | ep= 30 | 0.97s
+  [distilled_MoRA | linear | ELD | seed=2025] R2=0.6151 | RMSE=2.6127 | ep= 36 | 1.09s
+  [distilled_MoRA | linear | ELD | seed=2026] R2=0.6107 | RMSE=2.6862 | ep= 33 | 1.03s
+  [distilled_MoRA | linear | ELD | seed=9999] R2=0.5886 | RMSE=2.6035 | ep= 18 | 0.73s
+  --> distilled_MoRA | linear | ELD: R2=0.5922±0.0380, össz. idő=10.8s
+  [distilled_MoRA | mlp    | ELD | seed=  42] R2=0.8571 | RMSE=1.6521 | ep= 44 | 2.79s
+  [distilled_MoRA | mlp    | ELD | seed=   7] R2=0.8332 | RMSE=1.7175 | ep= 56 | 3.17s
+  [distilled_MoRA | mlp    | ELD | seed= 123] R2=0.8384 | RMSE=1.6843 | ep= 31 | 2.44s
+  [distilled_MoRA | mlp    | ELD | seed= 256] R2=0.8205 | RMSE=1.7450 | ep= 34 | 2.82s
+  [distilled_MoRA | mlp    | ELD | seed= 512] R2=0.8187 | RMSE=1.7230 | ep= 46 | 3.48s
+  [distilled_MoRA | mlp    | ELD | seed=1024] R2=0.7949 | RMSE=1.7000 | ep= 59 | 3.33s
+  [distilled_MoRA | mlp    | ELD | seed=2024] R2=0.8278 | RMSE=1.6733 | ep= 46 | 2.81s
+  [distilled_MoRA | mlp    | ELD | seed=2025] R2=0.8411 | RMSE=1.6789 | ep= 45 | 2.94s
+  [distilled_MoRA | mlp    | ELD | seed=2026] R2=0.8138 | RMSE=1.8579 | ep= 38 | 2.30s
+  [distilled_MoRA | mlp    | ELD | seed=9999] R2=0.7963 | RMSE=1.8318 | ep= 31 | 2.53s
+  --> distilled_MoRA | mlp | ELD: R2=0.8242±0.0196, össz. idő=28.6s
+  [distilled_MoRA | linear | HOU | seed=  42] R2=0.4855 | RMSE=6.9993 | ep= 46 | 1.30s
+  [distilled_MoRA | linear | HOU | seed=   7] R2=0.5105 | RMSE=7.0680 | ep= 42 | 1.22s
+  [distilled_MoRA | linear | HOU | seed= 123] R2=0.4500 | RMSE=7.3294 | ep= 28 | 0.92s
+  [distilled_MoRA | linear | HOU | seed= 256] R2=0.5280 | RMSE=6.3785 | ep= 42 | 1.23s
+  [distilled_MoRA | linear | HOU | seed= 512] R2=0.4936 | RMSE=6.7800 | ep= 42 | 1.24s
+  [distilled_MoRA | linear | HOU | seed=1024] R2=0.5150 | RMSE=6.7018 | ep= 16 | 0.70s
+  [distilled_MoRA | linear | HOU | seed=2024] R2=0.5210 | RMSE=6.4155 | ep= 35 | 1.08s
+  [distilled_MoRA | linear | HOU | seed=2025] R2=0.4799 | RMSE=7.0394 | ep= 57 | 1.53s
+  [distilled_MoRA | linear | HOU | seed=2026] R2=0.4665 | RMSE=7.2720 | ep= 36 | 1.11s
+  [distilled_MoRA | linear | HOU | seed=9999] R2=0.5399 | RMSE=6.3217 | ep= 39 | 1.17s
+  --> distilled_MoRA | linear | HOU: R2=0.4990±0.0287, össz. idő=11.5s
+  [distilled_MoRA | mlp    | HOU | seed=  42] R2=0.5966 | RMSE=6.1976 | ep= 57 | 3.60s
+  [distilled_MoRA | mlp    | HOU | seed=   7] R2=0.7214 | RMSE=5.3320 | ep= 46 | 2.88s
+  [distilled_MoRA | mlp    | HOU | seed= 123] R2=0.6774 | RMSE=5.6137 | ep= 63 | 3.50s
+  [distilled_MoRA | mlp    | HOU | seed= 256] R2=0.7087 | RMSE=5.0112 | ep= 66 | 3.38s
+  [distilled_MoRA | mlp    | HOU | seed= 512] R2=0.6781 | RMSE=5.4059 | ep= 51 | 2.79s
+  [distilled_MoRA | mlp    | HOU | seed=1024] R2=0.7017 | RMSE=5.2560 | ep= 59 | 3.12s
+  [distilled_MoRA | mlp    | HOU | seed=2024] R2=0.6969 | RMSE=5.1037 | ep= 27 | 1.80s
+  [distilled_MoRA | mlp    | HOU | seed=2025] R2=0.6851 | RMSE=5.4776 | ep= 31 | 1.93s
+  [distilled_MoRA | mlp    | HOU | seed=2026] R2=0.6562 | RMSE=5.8377 | ep= 99 | 4.69s
+  [distilled_MoRA | mlp    | HOU | seed=9999] R2=0.7147 | RMSE=4.9778 | ep= 45 | 2.64s
+  --> distilled_MoRA | mlp | HOU: R2=0.6837±0.0364, össz. idő=30.3s
+  [distilled_MoRA | linear | HSR | seed=  42] R2=0.5885 | RMSE=4.7211 | ep= 20 | 0.76s
+  [distilled_MoRA | linear | HSR | seed=   7] R2=0.6533 | RMSE=5.4577 | ep= 35 | 1.08s
+  [distilled_MoRA | linear | HSR | seed= 123] R2=0.6278 | RMSE=4.8825 | ep= 39 | 1.16s
+  [distilled_MoRA | linear | HSR | seed= 256] R2=0.6667 | RMSE=4.2829 | ep= 37 | 1.11s
+  [distilled_MoRA | linear | HSR | seed= 512] R2=0.5881 | RMSE=4.9827 | ep= 78 | 2.00s
+  [distilled_MoRA | linear | HSR | seed=1024] R2=0.7027 | RMSE=4.3356 | ep= 46 | 1.31s
+  [distilled_MoRA | linear | HSR | seed=2024] R2=0.6842 | RMSE=4.4185 | ep= 50 | 1.38s
+  [distilled_MoRA | linear | HSR | seed=2025] R2=0.6643 | RMSE=4.5385 | ep= 40 | 1.18s
+  [distilled_MoRA | linear | HSR | seed=2026] R2=0.6497 | RMSE=4.9368 | ep= 17 | 0.70s
+  [distilled_MoRA | linear | HSR | seed=9999] R2=0.6647 | RMSE=5.1298 | ep= 26 | 0.89s
+  --> distilled_MoRA | linear | HSR: R2=0.6490±0.0377, össz. idő=11.6s
+  [distilled_MoRA | mlp    | HSR | seed=  42] R2=0.7720 | RMSE=3.5139 | ep= 10 | 1.10s
+  [distilled_MoRA | mlp    | HSR | seed=   7] R2=0.8027 | RMSE=4.1170 | ep= 20 | 1.46s
+  [distilled_MoRA | mlp    | HSR | seed= 123] R2=0.7473 | RMSE=4.0233 | ep= 30 | 1.91s
+  [distilled_MoRA | mlp    | HSR | seed= 256] R2=0.8095 | RMSE=3.2377 | ep= 53 | 2.85s
+  [distilled_MoRA | mlp    | HSR | seed= 512] R2=0.7680 | RMSE=3.7396 | ep= 22 | 1.62s
+  [distilled_MoRA | mlp    | HSR | seed=1024] R2=0.8191 | RMSE=3.3819 | ep=  6 | 0.94s
+  [distilled_MoRA | mlp    | HSR | seed=2024] R2=0.8295 | RMSE=3.2468 | ep= 28 | 1.95s
+  [distilled_MoRA | mlp    | HSR | seed=2025] R2=0.8512 | RMSE=3.0214 | ep= 39 | 2.25s
+  [distilled_MoRA | mlp    | HSR | seed=2026] R2=0.8458 | RMSE=3.2752 | ep= 34 | 2.18s
+  [distilled_MoRA | mlp    | HSR | seed=9999] R2=0.8576 | RMSE=3.3430 | ep= 24 | 2.89s
+  --> distilled_MoRA | mlp | HSR: R2=0.8103±0.0379, össz. idő=19.2s
+
+=== Test R_squared — LINEAR Probe (mean ± std) ===
+model   distilled_MoRA
+task                  
+POP    0.6730 ± 0.0116
+CRI    0.6927 ± 0.0043
+NTL    0.6085 ± 0.0226
+EDU    0.6732 ± 0.0436
+ELD    0.5922 ± 0.0380
+HOU    0.4990 ± 0.0287
+HSR    0.6490 ± 0.0377
+
+=== Test R_squared — MLP Probe (mean ± std) ===
+model   distilled_MoRA
+task                  
+POP    0.7694 ± 0.0249
+CRI    0.7140 ± 0.0044
+NTL    0.6086 ± 0.0242
+EDU    0.8659 ± 0.0091
+ELD    0.8242 ± 0.0196
+HOU    0.6837 ± 0.0364
+HSR    0.8103 ± 0.0379
